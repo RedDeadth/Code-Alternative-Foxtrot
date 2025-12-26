@@ -1,0 +1,40 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+    padding-top: env(safe-area-inset-top);
+}
+
+/* SOLUCIÓN NUCLEAR: Evitar que el viewport se expanda */
+html,
+body {
+    overflow-x: hidden !important;
+    width: 100vw !important;
+    position: relative;
+    margin: 0;
+    padding: 0;
+}
+
+/* SOLUCIÓN DEFINITIVA: Control del margen por CSS puro */
+.main-content {
+    margin-left: 0;
+    max-width: 100vw !important;
+    overflow-x: hidden !important;
+    /* Por defecto móvil */
+}
+
+@media (min-width: 1024px) {
+    .main-content {
+        margin-left: 16rem;
+        max-width: calc(100vw - 16rem) !important;
+        /* 256px en desktop */
+    }
+}
+
+/* Safe area for mobile notch/status bar - Honor Magic 7 Lite */
+html,
+body {
+    padding-top: 40px !important;
+    padding-top: max(40px, env(safe-area-inset-top)) !important;
+}

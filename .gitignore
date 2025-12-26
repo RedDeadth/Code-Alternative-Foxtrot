@@ -1,0 +1,48 @@
+# Laravel
+/vendor
+/node_modules
+/public/build
+/public/hot
+/public/storage
+/storage/*.key
+/storage/pail
+.env
+.env.backup
+.env.production
+.phpactor.json
+.phpunit.result.cache
+/.phpunit.cache
+Homestead.json
+Homestead.yaml
+auth.json
+
+# Mobile apps
+/mobile-app/node_modules
+/mobile-app/android/.gradle
+/mobile-app/android/build
+/mobile-app/android/app/build
+/mobile-app/android/local.properties
+/mobile-definitive/node_modules
+/mobile-definitive/android/.gradle
+/mobile-definitive/android/build
+/mobile-definitive/android/app/build
+/mobile-definitive/android/local.properties
+
+# IDE
+/.fleet
+/.idea
+/.nova
+/.vscode
+/.zed
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+
+# Misc
+proyecto.zip
